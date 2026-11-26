@@ -23,3 +23,9 @@ Any component
 - must start wiyh capital letter
 - extension must .jsx
 - must return some html/ other component content
+
+##
+
+- rafce = arrow function shortcut
+- rfce = normal function shortcut
+

@@ -45,10 +45,13 @@ function App() {
 
   return (
     <>
-      <h1>Welcome to React</h1>
+      {/* <h1>Welcome to React</h1>
       <User />
       <Book name="let Us c" author="Yashwant Kanitkar" price="355" />
-      <Book {...bookData} />
+      <Book {...bookData[0]} />
+      <Book {...bookData[1]} />
+      <Book {...bookData[2]} /> */}
+      <Mybutton />
     </>
   );
 }
